@@ -14,5 +14,3 @@ My technical experience spans statistical analysis, causal inference, A/B testin
 Having transitioned from an eight-year career in education into data science, I bring a lifelong learning mindset, intellectual curiosity, and a strong ability to communicate complex ideas to diverse audiences. What motivates me most is not simply understanding what happened, but uncovering why it happened, quantifying its true impact, and identifying what we can do better.
 
 I'm particularly interested in opportunities across AdTech, MarTech, retail media, CTV and streaming, e-commerce, SaaS, fintech, and technology platforms, where I can leverage data science and measurement expertise to solve meaningful business problems, improve decision-making, and drive measurable growth.
-
-Open to new opportunities & Based in the San Francisco Bay Area 
