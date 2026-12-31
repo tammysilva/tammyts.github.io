@@ -13,4 +13,4 @@ Having transitioned from an eight-year career in education into data science, I 
 
 I'm particularly interested in opportunities across AdTech, MarTech, retail media, CTV and streaming, e-commerce, SaaS, fintech, and technology platforms, where I can leverage data science and measurement expertise to solve meaningful business problems, improve decision-making, and drive measurable growth.
 
-Open to new opportunities | Based in the San Francisco Bay Area 
+Open to new opportunities & Based in the San Francisco Bay Area 
