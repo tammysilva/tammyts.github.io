@@ -3,7 +3,7 @@ layout: page
 title: ""
 ---
 <div style="text-align: center;">
-  <img width="200" height="300" alt="CHL07524 - Copy" src="https://github.com/user-attachments/assets/66274f3e-2272-4cae-9d29-5fcb0d33a38f" />
+  <img width="250" height="375" alt="CHL07524 - Copy" src="https://github.com/user-attachments/assets/66274f3e-2272-4cae-9d29-5fcb0d33a38f" />
 </div>
 I'm a full-stack data scientist and analytics lead with a strong STEM background, a bachelor's degree in Physics, and a master's degree in Engineering specializing in Data Science from the University of California, Riverside. My professional journey spans retail media, advertising, e-commerce, finance, and education, bringing together analytical rigor, technical expertise, business acumen, and a multidisciplinary perspective on solving complex problems.
 
